@@ -127,12 +127,153 @@ scripts/       derleme yardımcıları
 
 Yeni bir arayüz metni eklerken onu `i18n.py` içindeki iki dile de ekleyin; testler eksik anahtarı yakalar.
 
-## Lisans
+## Lisans / License
 
-Copyright (C) 2026 Pyvot katkıda bulunanları.
+**Pyvot — Copyright (C) 2026 Pyvot katkıda bulunanları / Pyvot contributors**
 
-Pyvot, **GNU General Public License sürüm 3 ya da (isteğinize göre) daha sonraki bir sürüm** (GPL-3.0-or-later) ile lisanslanmıştır; metni [LICENSE](LICENSE) dosyasındadır. Program hiçbir garanti olmadan dağıtılır.
+**GPL-3.0-or-later** · [LICENSE](LICENSE) · Kaynak kod / Source code: https://github.com/yunusemrecan/ahmetproje
 
-Uygulamanın içinde başka projelerin bileşenleri de dağıtılır: Python (PSF), Qt / PySide6 ve Qt WebEngine (LGPL-3.0), Chromium (BSD-3-Clause), Monaco Editor (MIT), uv (MIT/Apache-2.0), Ruff (MIT), packaging (Apache-2.0/BSD) ve PyInstaller başlatıcısı (GPL-2.0, istisnalı). Lisans metinleri her derlemede `scripts/third_party_notices.py` ile toplanır ve kurulumda `THIRD_PARTY_NOTICES.txt` olarak gelir; uygulamada **Ayarlar › Hakkında › Üçüncü taraf lisansları**'ndan açılabilir. Qt kütüphaneleri `_internal\PySide6` altında ayrı dosyalardır; LGPL gereği kendi sürümünüzle değiştirebilirsiniz.
+Pyvot ile birlikte dağıtılan bileşenler / Components distributed with Pyvot:
 
-Not: Proje şablonlarının kurduğu paketler (pandas, Flask, PySide6, pygame-ce…) Pyvot'un içinde dağıtılmaz; projenizi oluştururken sizin bilgisayarınıza indirilir ve kendi lisanslarıyla gelir.
+| Bileşen / Component | Lisans / License | Not / Note |
+|---|---|---|
+| Python | PSF-2.0 | Python ve içerdiği kütüphaneler / Python and its bundled libraries |
+| Qt 6, PySide6, Shiboken6, Qt WebEngine | LGPL-3.0 | `_internal\PySide6` altında ayrı dosyalar / separate files |
+| Chromium (Qt WebEngine içinde / inside Qt WebEngine) | BSD-3-Clause + bileşenleri / its components | [Liste / list](https://doc.qt.io/qt-6/qtwebengine-licensing.html) |
+| Monaco Editor | MIT | + `ThirdPartyNotices.txt` |
+| uv | MIT / Apache-2.0 | |
+| Ruff | MIT | |
+| packaging | Apache-2.0 / BSD-2-Clause | |
+| PyInstaller (başlatıcı / bootloader) | GPL-2.0-or-later + bootloader istisnası / exception | |
+
+Tüm lisans metinleri kurulumdaki `THIRD_PARTY_NOTICES.txt` dosyasındadır (uygulamada: **Ayarlar › Hakkında › Üçüncü taraf lisansları**). / All license texts are in `THIRD_PARTY_NOTICES.txt` in the installation (in the app: **Settings › About › Third-party notices**).
+
+<details open>
+<summary><b>🇹🇷 Türkçe</b></summary>
+
+**Lisans.** Pyvot, GNU Genel Kamu Lisansı (GNU General Public License) **sürüm 3 ya da (isteğinize göre) daha sonraki herhangi bir sürümü** ile lisanslanmış özgür ve açık kaynaklı bir yazılımdır. Lisansın tam metni [LICENSE](LICENSE) dosyasındadır. Bu bölüm yalnızca bir özettir: hukuken geçerli olan, lisansın İngilizce resmî metnidir. Bu özet hukuki danışmanlık değildir.
+
+**Neler yapabilirsiniz?**
+- Pyvot'u kişisel ya da ticari, **her amaçla** ücretsiz kullanabilirsiniz.
+- Kaynak kodunu inceleyebilir, **değiştirebilir** ve kendi ihtiyacınıza göre uyarlayabilirsiniz.
+- Pyvot'un kopyalarını ve değiştirdiğiniz sürümleri **paylaşabilir**, hatta ücret karşılığında dağıtabilirsiniz.
+
+**Dağıtırsanız uymanız gereken koşullar.** Pyvot'u ya da değiştirdiğiniz bir sürümünü başkalarına verirseniz (internetten paylaşmak, satmak, bir kuruluşun dışına vermek dahil):
+- Dağıttığınız sürüm de **aynı lisansla** (GPL-3.0-or-later) dağıtılmalıdır. Kodu kapalı hale getiremez, kullanıcıların haklarını kısıtlayan ek koşullar koyamazsınız.
+- Programla birlikte **kaynak kodunu** da vermeli ya da kaynak koda nasıl ulaşılacağını açıkça belirtmelisiniz.
+- Telif ve lisans bildirimlerini korumalı; bir sürümü değiştirdiyseniz bunu ve tarihini belirtmelisiniz.
+- Bu koşullar yalnızca **dağıtım** için geçerlidir. Pyvot'u kendiniz ya da kuruluşunuz içinde, değiştirerek de kullansanız, başkasına vermedikçe bir yükümlülüğünüz yoktur.
+
+**Garanti yoktur.** Pyvot **"OLDUĞU GİBİ" (AS IS)** sunulur. Yürürlükteki hukukun izin verdiği ölçüde, açık ya da örtük **hiçbir garanti verilmez**; programın belirli bir amaca uygunluğu, hatasız çalışması ya da güvenilirliği taahhüt edilmez. Programın kullanımından doğabilecek her türlü risk kullanana aittir ve yazarlar, veri kaybı dahil hiçbir zarardan **sorumlu tutulamaz** (lisansın 15. ve 16. maddeleri). Önemli projelerinizi düzenli olarak yedeklemeniz ve sürüm kontrolü (Git) kullanmanız önerilir.
+
+**Pyvot ile oluşturduğunuz projeler sizindir.** Pyvot'un lisansı, Pyvot'un kendisini kapsar; Pyvot ile yazdığınız kodu ya da oluşturduğunuz projeleri kapsamaz. Ayrıca, lisansın 7. maddesi uyarınca **ek bir izin** olarak: yeni proje sihirbazının şablonlardan ürettiği dosyaları (örneğin `main.py`, `README.md`, `.vscode` ayarları) GPL koşullarına bağlı kalmadan, istediğiniz lisansla ya da hiçbir lisans olmadan kullanabilir, değiştirebilir ve dağıtabilirsiniz (bkz. [licenses/template-exception.txt](licenses/template-exception.txt)).
+
+**Üçüncü taraf bileşenler.** Pyvot, yukarıdaki tabloda listelenen açık kaynak bileşenleri içerir; her biri kendi sahibinin telif hakkı altındadır ve kendi lisansıyla dağıtılır. Qt kütüphaneleri LGPL-3.0 kapsamındadır ve kurulum klasöründe `_internal\PySide6` altında ayrı dosyalar olarak bulunur: bunları, uyumlu ve kendi değiştirdiğiniz ya da derlediğiniz Qt dosyalarıyla değiştirme hakkına sahipsiniz. Qt'nin kaynak kodu https://download.qt.io/official_releases/qt/ ve PySide6'nınki https://code.qt.io/cgit/pyside/pyside-setup.git/ adresindedir.
+
+**Şablonların kurduğu paketler.** Proje şablonlarının kurduğu paketler (pandas, matplotlib, Flask, FastAPI, PySide6, pygame-ce…) Pyvot'un içinde dağıtılmaz; projenizi oluşturduğunuzda doğrudan PyPI'den sizin bilgisayarınıza indirilir ve kendi lisanslarıyla gelir. Bu paketleri kullanan projelerinizi dağıtırken o lisanslara uymak size düşer.
+
+</details>
+
+<details>
+<summary><b>🇬🇧 English</b></summary>
+
+**License.** Pyvot is free and open-source software, licensed under the GNU General Public License, **version 3 or (at your option) any later version**. The full text is in the [LICENSE](LICENSE) file. This section is only a summary: the official English text of the license is what is legally binding. This summary is not legal advice.
+
+**What you may do**
+- Use Pyvot free of charge for **any purpose**, personal or commercial.
+- Study the source code, **modify** it and adapt it to your needs.
+- **Share** copies of Pyvot and of your modified versions, including for a fee.
+
+**Conditions if you distribute it.** If you give Pyvot or a modified version of it to others (including publishing it online, selling it, or giving it outside your organization):
+- The version you distribute must be licensed under the **same license** (GPL-3.0-or-later). You may not make it closed-source or add terms that restrict the recipients' rights.
+- You must provide the **source code** along with the program, or clearly state how to obtain it.
+- You must keep the copyright and license notices, and state that you modified the program and when.
+- These conditions apply only to **distribution**. If you use Pyvot yourself or inside your organization, even modified, you have no obligations as long as you do not give it to others.
+
+**No warranty.** Pyvot is provided **"AS IS"**. To the extent permitted by applicable law, **there is no warranty** of any kind, express or implied, including fitness for a particular purpose, error-free operation or reliability. The entire risk of using the program is with you, and the authors **shall not be liable** for any damages, including data loss (sections 15 and 16 of the license). Back up important projects regularly and use version control (Git).
+
+**The projects you create are yours.** Pyvot's license covers Pyvot itself; it does not cover the code you write or the projects you create with it. In addition, as an **additional permission** under section 7 of the license: the files that the new-project wizard generates from its templates (for example `main.py`, `README.md`, the `.vscode` settings) may be used, modified and distributed under any license you choose, or none, without the conditions of the GPL (see [licenses/template-exception.txt](licenses/template-exception.txt)).
+
+**Third-party components.** Pyvot includes the open-source components listed in the table above; each is copyrighted by its owners and distributed under its own license. The Qt libraries are under the LGPL-3.0 and are installed as separate files under `_internal\PySide6`: you have the right to replace them with compatible Qt files that you modified or built yourself. Qt's source code is available at https://download.qt.io/official_releases/qt/ and PySide6's at https://code.qt.io/cgit/pyside/pyside-setup.git/.
+
+**Packages installed by templates.** The packages that project templates install (pandas, matplotlib, Flask, FastAPI, PySide6, pygame-ce…) are not distributed with Pyvot; they are downloaded from PyPI to your computer when you create a project and come with their own licenses. When you distribute projects that use them, complying with those licenses is up to you.
+
+</details>
+
+<details>
+<summary><b>🇫🇷 Français</b></summary>
+
+**Licence.** Pyvot est un logiciel libre et open source, distribué sous la licence publique générale GNU (GNU General Public License), **version 3 ou (à votre choix) toute version ultérieure**. Le texte intégral se trouve dans le fichier [LICENSE](LICENSE). Cette section n'est qu'un résumé : seul le texte officiel anglais de la licence fait foi. Ce résumé ne constitue pas un conseil juridique.
+
+**Ce que vous pouvez faire**
+- Utiliser Pyvot gratuitement, **pour tout usage**, personnel ou commercial.
+- Étudier le code source, le **modifier** et l'adapter à vos besoins.
+- **Partager** des copies de Pyvot et de vos versions modifiées, y compris contre rémunération.
+
+**Conditions en cas de distribution.** Si vous transmettez Pyvot ou une version modifiée à d'autres personnes (publication en ligne, vente ou transmission hors de votre organisation comprises) :
+- La version distribuée doit être placée sous la **même licence** (GPL-3.0-or-later). Vous ne pouvez pas la rendre propriétaire ni ajouter des conditions qui restreignent les droits des destinataires.
+- Vous devez fournir le **code source** avec le programme, ou indiquer clairement comment l'obtenir.
+- Vous devez conserver les mentions de droit d'auteur et de licence, et indiquer que vous avez modifié le programme, ainsi que la date.
+- Ces conditions ne s'appliquent qu'à la **distribution**. Si vous utilisez Pyvot vous-même ou au sein de votre organisation, même modifié, vous n'avez aucune obligation tant que vous ne le transmettez pas à d'autres.
+
+**Aucune garantie.** Pyvot est fourni **« EN L'ÉTAT » (AS IS)**. Dans les limites permises par la loi applicable, **aucune garantie** n'est donnée, expresse ou implicite, notamment d'adéquation à un usage particulier, de fonctionnement sans erreur ou de fiabilité. Vous assumez l'intégralité des risques liés à l'utilisation du programme et les auteurs **ne pourront être tenus responsables** d'aucun dommage, y compris la perte de données (articles 15 et 16 de la licence). Sauvegardez régulièrement vos projets importants et utilisez un gestionnaire de versions (Git).
+
+**Les projets que vous créez vous appartiennent.** La licence de Pyvot couvre Pyvot lui-même ; elle ne couvre ni le code que vous écrivez ni les projets que vous créez avec lui. De plus, à titre d'**autorisation supplémentaire** au sens de l'article 7 de la licence : les fichiers que l'assistant de nouveau projet génère à partir de ses modèles (par exemple `main.py`, `README.md`, les réglages `.vscode`) peuvent être utilisés, modifiés et distribués sous la licence de votre choix, ou sans licence, sans être soumis aux conditions de la GPL (voir [licenses/template-exception.txt](licenses/template-exception.txt)).
+
+**Composants tiers.** Pyvot inclut les composants open source listés dans le tableau ci-dessus ; chacun appartient à ses auteurs et est distribué sous sa propre licence. Les bibliothèques Qt sont sous LGPL-3.0 et installées sous forme de fichiers séparés dans `_internal\PySide6` : vous avez le droit de les remplacer par des fichiers Qt compatibles que vous avez modifiés ou compilés vous-même. Le code source de Qt est disponible sur https://download.qt.io/official_releases/qt/ et celui de PySide6 sur https://code.qt.io/cgit/pyside/pyside-setup.git/.
+
+**Paquets installés par les modèles.** Les paquets installés par les modèles de projet (pandas, matplotlib, Flask, FastAPI, PySide6, pygame-ce…) ne sont pas distribués avec Pyvot ; ils sont téléchargés depuis PyPI sur votre ordinateur lors de la création d'un projet et sont soumis à leurs propres licences. Si vous distribuez des projets qui les utilisent, il vous appartient de respecter ces licences.
+
+</details>
+
+<details>
+<summary><b>🇪🇸 Español</b></summary>
+
+**Licencia.** Pyvot es software libre y de código abierto, distribuido bajo la Licencia Pública General de GNU (GNU General Public License), **versión 3 o (a su elección) cualquier versión posterior**. El texto completo está en el archivo [LICENSE](LICENSE). Esta sección es solo un resumen: lo que tiene validez legal es el texto oficial en inglés de la licencia. Este resumen no constituye asesoramiento legal.
+
+**Lo que puede hacer**
+- Usar Pyvot gratuitamente para **cualquier fin**, personal o comercial.
+- Estudiar el código fuente, **modificarlo** y adaptarlo a sus necesidades.
+- **Compartir** copias de Pyvot y de sus versiones modificadas, incluso cobrando por ello.
+
+**Condiciones si lo distribuye.** Si entrega Pyvot o una versión modificada a otras personas (incluido publicarlo en internet, venderlo o entregarlo fuera de su organización):
+- La versión que distribuya debe tener la **misma licencia** (GPL-3.0-or-later). No puede convertirla en software cerrado ni añadir condiciones que restrinjan los derechos de quienes la reciben.
+- Debe proporcionar el **código fuente** junto con el programa, o indicar claramente cómo obtenerlo.
+- Debe conservar los avisos de derechos de autor y de licencia, e indicar que modificó el programa y cuándo.
+- Estas condiciones solo se aplican a la **distribución**. Si usa Pyvot usted mismo o dentro de su organización, aunque lo haya modificado, no tiene ninguna obligación mientras no lo entregue a otros.
+
+**Sin garantía.** Pyvot se ofrece **"TAL CUAL" (AS IS)**. En la medida en que lo permita la ley aplicable, **no se otorga ninguna garantía**, expresa o implícita, incluida la idoneidad para un fin determinado, el funcionamiento sin errores o la fiabilidad. Usted asume todo el riesgo derivado del uso del programa y los autores **no serán responsables** de ningún daño, incluida la pérdida de datos (secciones 15 y 16 de la licencia). Haga copias de seguridad de sus proyectos importantes con regularidad y use control de versiones (Git).
+
+**Los proyectos que crea son suyos.** La licencia de Pyvot cubre a Pyvot en sí; no cubre el código que usted escribe ni los proyectos que crea con él. Además, como **permiso adicional** según la sección 7 de la licencia: los archivos que el asistente de nuevo proyecto genera a partir de sus plantillas (por ejemplo `main.py`, `README.md`, la configuración de `.vscode`) pueden usarse, modificarse y distribuirse bajo la licencia que usted elija, o sin licencia, sin las condiciones de la GPL (consulte [licenses/template-exception.txt](licenses/template-exception.txt)).
+
+**Componentes de terceros.** Pyvot incluye los componentes de código abierto enumerados en la tabla anterior; cada uno pertenece a sus autores y se distribuye bajo su propia licencia. Las bibliotecas de Qt están bajo la LGPL-3.0 y se instalan como archivos separados en `_internal\PySide6`: tiene derecho a sustituirlas por archivos de Qt compatibles que usted haya modificado o compilado. El código fuente de Qt está en https://download.qt.io/official_releases/qt/ y el de PySide6 en https://code.qt.io/cgit/pyside/pyside-setup.git/.
+
+**Paquetes instalados por las plantillas.** Los paquetes que instalan las plantillas de proyecto (pandas, matplotlib, Flask, FastAPI, PySide6, pygame-ce…) no se distribuyen con Pyvot; se descargan de PyPI a su ordenador al crear un proyecto y tienen sus propias licencias. Si distribuye proyectos que los usan, le corresponde a usted cumplir esas licencias.
+
+</details>
+
+<details>
+<summary><b>🇧🇷 Português</b></summary>
+
+**Licença.** O Pyvot é software livre e de código aberto, distribuído sob a Licença Pública Geral GNU (GNU General Public License), **versão 3 ou (a seu critério) qualquer versão posterior**. O texto completo está no arquivo [LICENSE](LICENSE). Esta seção é apenas um resumo: o que tem validade jurídica é o texto oficial em inglês da licença. Este resumo não constitui aconselhamento jurídico.
+
+**O que você pode fazer**
+- Usar o Pyvot gratuitamente para **qualquer finalidade**, pessoal ou comercial.
+- Estudar o código-fonte, **modificá-lo** e adaptá-lo às suas necessidades.
+- **Compartilhar** cópias do Pyvot e das suas versões modificadas, inclusive mediante pagamento.
+
+**Condições se você o distribuir.** Se você entregar o Pyvot ou uma versão modificada a outras pessoas (incluindo publicá-lo na internet, vendê-lo ou entregá-lo fora da sua organização):
+- A versão distribuída deve usar a **mesma licença** (GPL-3.0-or-later). Você não pode torná-la de código fechado nem acrescentar condições que restrinjam os direitos de quem a recebe.
+- Você deve fornecer o **código-fonte** junto com o programa, ou indicar claramente como obtê-lo.
+- Você deve manter os avisos de direitos autorais e de licença, e informar que modificou o programa e quando.
+- Essas condições só se aplicam à **distribuição**. Se você usar o Pyvot sozinho ou dentro da sua organização, mesmo modificado, não tem nenhuma obrigação enquanto não o entregar a outras pessoas.
+
+**Sem garantia.** O Pyvot é fornecido **"NO ESTADO EM QUE SE ENCONTRA" (AS IS)**. Na medida permitida pela lei aplicável, **não há nenhuma garantia**, expressa ou implícita, incluindo adequação a uma finalidade específica, funcionamento sem erros ou confiabilidade. Todo o risco do uso do programa é seu, e os autores **não serão responsáveis** por nenhum dano, incluindo perda de dados (seções 15 e 16 da licença). Faça backup dos seus projetos importantes regularmente e use controle de versão (Git).
+
+**Os projetos que você cria são seus.** A licença do Pyvot cobre o próprio Pyvot; ela não cobre o código que você escreve nem os projetos que você cria com ele. Além disso, como **permissão adicional** nos termos da seção 7 da licença: os arquivos que o assistente de novo projeto gera a partir dos seus modelos (por exemplo `main.py`, `README.md`, as configurações de `.vscode`) podem ser usados, modificados e distribuídos sob a licença que você escolher, ou sem licença, sem as condições da GPL (veja [licenses/template-exception.txt](licenses/template-exception.txt)).
+
+**Componentes de terceiros.** O Pyvot inclui os componentes de código aberto listados na tabela acima; cada um pertence aos seus autores e é distribuído sob sua própria licença. As bibliotecas do Qt estão sob a LGPL-3.0 e são instaladas como arquivos separados em `_internal\PySide6`: você tem o direito de substituí-las por arquivos do Qt compatíveis que você mesmo modificou ou compilou. O código-fonte do Qt está em https://download.qt.io/official_releases/qt/ e o do PySide6 em https://code.qt.io/cgit/pyside/pyside-setup.git/.
+
+**Pacotes instalados pelos modelos.** Os pacotes que os modelos de projeto instalam (pandas, matplotlib, Flask, FastAPI, PySide6, pygame-ce…) não são distribuídos com o Pyvot; eles são baixados do PyPI para o seu computador quando você cria um projeto e têm suas próprias licenças. Ao distribuir projetos que os usam, cabe a você cumprir essas licenças.
+
+</details>

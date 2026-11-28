@@ -1,0 +1,32 @@
+Pyvot şablon istisnası / Pyvot template exception
+==================================================
+
+Türkçe
+------
+GNU GPL sürüm 3'ün 7. maddesi uyarınca ek izin:
+
+Pyvot'un yeni proje sihirbazının src/pyvot/templates klasöründeki şablonlardan
+ürettiği ve bir kullanıcının projesine yazdığı dosyalar (ör. main.py,
+README.md, .gitignore, pyproject.toml, .vscode ayarları, örnek veri ve test
+dosyaları), GNU GPL koşullarına bağlı olmaksızın, herhangi bir lisansla ya da
+lisanssız olarak kullanılabilir, değiştirilebilir ve dağıtılabilir.
+
+Bu izin yalnızca üretilen proje dosyalarını kapsar; Pyvot'un kendisi ve
+şablonların Pyvot içindeki kaynak hâli GNU GPL sürüm 3 ya da sonrası ile
+lisanslı kalmaya devam eder. Pyvot'u değiştirip dağıtanlar bu izni kendi
+sürümlerinden kaldırabilir.
+
+English
+-------
+Additional permission under section 7 of the GNU GPL version 3:
+
+The files that Pyvot's new-project wizard generates from the templates in the
+src/pyvot/templates folder and writes into a user's project (for example
+main.py, README.md, .gitignore, pyproject.toml, the .vscode settings, sample
+data and test files) may be used, modified and distributed under any license,
+or none, without the conditions of the GNU GPL.
+
+This permission covers only the generated project files; Pyvot itself and the
+templates' source form inside Pyvot remain licensed under the GNU GPL version 3
+or later. Anyone who modifies and distributes Pyvot may remove this permission
+from their version.

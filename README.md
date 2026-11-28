@@ -146,7 +146,7 @@ Pyvot ile birlikte dağıtılan bileşenler / Components distributed with Pyvot:
 | packaging | Apache-2.0 / BSD-2-Clause | |
 | PyInstaller (başlatıcı / bootloader) | GPL-2.0-or-later + bootloader istisnası / exception | |
 
-**Gizlilik / Privacy:** Pyvot kişisel veri toplamaz / Pyvot collects no personal data — [PRIVACY.md](PRIVACY.md) · **Güvenlik açığı bildirimi / Reporting vulnerabilities:** [SECURITY.md](SECURITY.md)
+**Gizlilik / Privacy:** Pyvot kişisel veri toplamaz / Pyvot collects no personal data — [PRIVACY.md](PRIVACY.md)
 
 Tüm lisans metinleri kurulumdaki `THIRD_PARTY_NOTICES.txt` dosyasındadır (uygulamada: **Ayarlar › Hakkında › Üçüncü taraf lisansları**). / All license texts are in `THIRD_PARTY_NOTICES.txt` in the installation (in the app: **Settings › About › Third-party notices**).
 

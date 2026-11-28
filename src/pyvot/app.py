@@ -152,7 +152,12 @@ def _self_test(app, ctx) -> int:  # noqa: ANN001
     note("workspace opened")
     editor = getattr(window, "editor", None)
 
+    result = {"code": 1, "finished": False}
+
     def finish() -> None:
+        if result["finished"]:
+            return
+        result["finished"] = True
         ready = editor is not None and editor.is_ready
         note(f"monaco: {'ready' if ready else 'NOT READY'}")
         if editor is not None and not ready:
@@ -160,18 +165,30 @@ def _self_test(app, ctx) -> int:  # noqa: ANN001
                 note(line)
         ok = ready and uvtool.find_uv() is not None and ruff.find_ruff() is not None
         note("OK" if ok else "FAILED")
-        # QtWebEngine'in kapanışı bazen takılıyor; sonuç yazıldıktan sonra hemen çık.
-        # Pencereli (konsolsuz) Windows uygulamasında sys.stdout None'dır.
-        if sys.stdout is not None:
-            sys.stdout.flush()
-        os._exit(0 if ok else 1)
+        result["code"] = 0 if ok else 1
+        # Kullanıcının yaptığı gibi normal kapan; çıkışta çökme ya da takılma da
+        # böylece yakalanır. Takılırsa güvenlik zamanlayıcısı süreci sonlandırır.
+        import threading
+
+        def watchdog() -> None:
+            note("exit hang")
+            os._exit(3)
+
+        timer = threading.Timer(30, watchdog)
+        timer.daemon = True
+        timer.start()
+        note("closing")
+        window._closing_ok = True  # type: ignore[attr-defined]
+        for widget in app.topLevelWidgets():
+            widget.close()
+        app.quit()
 
     if editor is not None:
         editor.ready.connect(lambda: QTimer.singleShot(500, finish))
     QTimer.singleShot(60000, finish)
     app.exec()
-    return 1
-
+    note("exited cleanly")
+    return result["code"]
 
 if __name__ == "__main__":
     raise SystemExit(main())

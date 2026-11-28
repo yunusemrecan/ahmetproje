@@ -61,11 +61,19 @@ _UNUSED_QT = _re.compile(
 )
 
 
+# Pakete girmemesi gereken diğer dosyalar:
+# - FFmpeg (QtMultimedia için; Pyvot kullanmıyor)
+# - opengl32sw.dll (Mesa yazılımsal OpenGL; editörün Chromium'u kendi yazılımsal
+#   çizicisini kullanıyor). Lisans metni bu ortamda doğrulanamadığı için dağıtılmıyor.
+_UNUSED_FILES = _re.compile(r"^(avcodec|avformat|avutil|swresample|swscale)-\d+\.dll$|^opengl32sw\.dll$", _re.I)
+
+
 def _wanted(entry) -> bool:
     dest = entry[0].replace("\\", "/")
     if "/qml/" in dest or dest.startswith("PySide6/Qt/qml"):
         return False  # QML dosyaları: Pyvot Qt Widgets kullanıyor
-    return not _UNUSED_QT.match(dest.rsplit("/", 1)[-1])
+    name = dest.rsplit("/", 1)[-1]
+    return not (_UNUSED_QT.match(name) or _UNUSED_FILES.match(name))
 
 
 a.datas = [entry for entry in a.datas if _keep(entry) and _wanted(entry)]

@@ -111,7 +111,8 @@ class MainWindow(QMainWindow):
             tr("menu.about"),
             f"<h3>{APP_NAME} {__version__}</h3><p>{tr('about.text')}</p>"
             f"<p>{tr('about.license_line')}<br>"
-            f"<a href='https://github.com/yunusemrecan/ahmetproje'>{tr('about.source')}</a></p>"
+            f"<a href='https://github.com/yunusemrecan/ahmetproje'>{tr('about.source')}</a> · "
+            f"<a href='https://github.com/yunusemrecan/ahmetproje/blob/main/PRIVACY.md'>{tr('about.privacy')}</a></p>"
             f"<p>{tr('about.see_settings')}</p>",
         )
 

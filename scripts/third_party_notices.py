@@ -123,6 +123,18 @@ def build() -> str:
         dist, texts = dist_license_texts(name)
         bodies = [f"--- {file} ---\n{text}" for file, text in texts]
         out.append(section(f"{dist.metadata['Name']} {dist.version}", label(dist), *bodies))
+    out.append(
+        section(
+            "Microsoft Visual C++ çalışma zamanı / runtime",
+            "vcruntime140*.dll, msvcp140*.dll, concrt140.dll …",
+            "Bu dosyalar Microsoft Corporation'ın Visual C++ Redistributable paketinin\n"
+            "parçalarıdır ve Microsoft'un yeniden dağıtıma izin veren yazılım lisans\n"
+            "koşullarıyla, Qt for Python ve Python ile birlikte dağıtılır.\n"
+            "These files are part of Microsoft Corporation's Visual C++ Redistributable\n"
+            "and are distributed with Qt for Python and Python under Microsoft's\n"
+            "software license terms, which permit their redistribution.",
+        )
+    )
     dist, texts = dist_license_texts("pyinstaller")
     out.append(
         section(

@@ -146,6 +146,8 @@ Pyvot ile birlikte dağıtılan bileşenler / Components distributed with Pyvot:
 | packaging | Apache-2.0 / BSD-2-Clause | |
 | PyInstaller (başlatıcı / bootloader) | GPL-2.0-or-later + bootloader istisnası / exception | |
 
+**Gizlilik / Privacy:** Pyvot kişisel veri toplamaz / Pyvot collects no personal data — [PRIVACY.md](PRIVACY.md) · **Güvenlik açığı bildirimi / Reporting vulnerabilities:** [SECURITY.md](SECURITY.md)
+
 Tüm lisans metinleri kurulumdaki `THIRD_PARTY_NOTICES.txt` dosyasındadır (uygulamada: **Ayarlar › Hakkında › Üçüncü taraf lisansları**). / All license texts are in `THIRD_PARTY_NOTICES.txt` in the installation (in the app: **Settings › About › Third-party notices**).
 
 <details open>
@@ -165,6 +167,8 @@ Tüm lisans metinleri kurulumdaki `THIRD_PARTY_NOTICES.txt` dosyasındadır (uyg
 - Bu koşullar yalnızca **dağıtım** için geçerlidir. Pyvot'u kendiniz ya da kuruluşunuz içinde, değiştirerek de kullansanız, başkasına vermedikçe bir yükümlülüğünüz yoktur.
 
 **Garanti yoktur.** Pyvot **"OLDUĞU GİBİ" (AS IS)** sunulur. Yürürlükteki hukukun izin verdiği ölçüde, açık ya da örtük **hiçbir garanti verilmez**; programın belirli bir amaca uygunluğu, hatasız çalışması ya da güvenilirliği taahhüt edilmez. Programın kullanımından doğabilecek her türlü risk kullanana aittir ve yazarlar, veri kaybı dahil hiçbir zarardan **sorumlu tutulamaz** (lisansın 15. ve 16. maddeleri). Önemli projelerinizi düzenli olarak yedeklemeniz ve sürüm kontrolü (Git) kullanmanız önerilir.
+
+**Emredici hukuk saklıdır.** Bu garanti ve sorumluluk reddi, yalnızca yürürlükteki hukukun izin verdiği ölçüde geçerlidir. Türkiye'de 6502 sayılı Tüketicinin Korunması Hakkında Kanun gibi, sözleşmeyle ya da lisansla ortadan kaldırılamayan emredici kurallardan doğan haklarınız (örneğin kast veya ağır kusurdan doğan sorumluluk) bu metinle kısıtlanmaz. Başka ülkelerdeki benzer emredici kurallar için de aynısı geçerlidir.
 
 **Pyvot ile oluşturduğunuz projeler sizindir.** Pyvot'un lisansı, Pyvot'un kendisini kapsar; Pyvot ile yazdığınız kodu ya da oluşturduğunuz projeleri kapsamaz. Ayrıca, lisansın 7. maddesi uyarınca **ek bir izin** olarak: yeni proje sihirbazının şablonlardan ürettiği dosyaları (örneğin `main.py`, `README.md`, `.vscode` ayarları) GPL koşullarına bağlı kalmadan, istediğiniz lisansla ya da hiçbir lisans olmadan kullanabilir, değiştirebilir ve dağıtabilirsiniz (bkz. [licenses/template-exception.txt](licenses/template-exception.txt)).
 
@@ -192,6 +196,8 @@ Tüm lisans metinleri kurulumdaki `THIRD_PARTY_NOTICES.txt` dosyasındadır (uyg
 
 **No warranty.** Pyvot is provided **"AS IS"**. To the extent permitted by applicable law, **there is no warranty** of any kind, express or implied, including fitness for a particular purpose, error-free operation or reliability. The entire risk of using the program is with you, and the authors **shall not be liable** for any damages, including data loss (sections 15 and 16 of the license). Back up important projects regularly and use version control (Git).
 
+**Mandatory law is not affected.** This disclaimer of warranty and liability applies only to the extent permitted by applicable law. It does not restrict rights you have under mandatory rules that cannot be waived by contract or license, such as consumer protection laws (in Turkey, Law No. 6502 on Consumer Protection) or liability for intent or gross negligence.
+
 **The projects you create are yours.** Pyvot's license covers Pyvot itself; it does not cover the code you write or the projects you create with it. In addition, as an **additional permission** under section 7 of the license: the files that the new-project wizard generates from its templates (for example `main.py`, `README.md`, the `.vscode` settings) may be used, modified and distributed under any license you choose, or none, without the conditions of the GPL (see [licenses/template-exception.txt](licenses/template-exception.txt)).
 
 **Third-party components.** Pyvot includes the open-source components listed in the table above; each is copyrighted by its owners and distributed under its own license. The Qt libraries are under the LGPL-3.0 and are installed as separate files under `_internal\PySide6`: you have the right to replace them with compatible Qt files that you modified or built yourself. Qt's source code is available at https://download.qt.io/official_releases/qt/ and PySide6's at https://code.qt.io/cgit/pyside/pyside-setup.git/.
@@ -217,6 +223,8 @@ Tüm lisans metinleri kurulumdaki `THIRD_PARTY_NOTICES.txt` dosyasındadır (uyg
 - Ces conditions ne s'appliquent qu'à la **distribution**. Si vous utilisez Pyvot vous-même ou au sein de votre organisation, même modifié, vous n'avez aucune obligation tant que vous ne le transmettez pas à d'autres.
 
 **Aucune garantie.** Pyvot est fourni **« EN L'ÉTAT » (AS IS)**. Dans les limites permises par la loi applicable, **aucune garantie** n'est donnée, expresse ou implicite, notamment d'adéquation à un usage particulier, de fonctionnement sans erreur ou de fiabilité. Vous assumez l'intégralité des risques liés à l'utilisation du programme et les auteurs **ne pourront être tenus responsables** d'aucun dommage, y compris la perte de données (articles 15 et 16 de la licence). Sauvegardez régulièrement vos projets importants et utilisez un gestionnaire de versions (Git).
+
+**Les dispositions impératives restent applicables.** Cette exclusion de garantie et de responsabilité ne s'applique que dans la mesure permise par la loi applicable. Elle ne limite pas les droits que vous tirez de règles impératives auxquelles un contrat ou une licence ne peut déroger, comme le droit de la consommation (en Turquie, la loi n° 6502 sur la protection des consommateurs) ou la responsabilité pour faute intentionnelle ou lourde.
 
 **Les projets que vous créez vous appartiennent.** La licence de Pyvot couvre Pyvot lui-même ; elle ne couvre ni le code que vous écrivez ni les projets que vous créez avec lui. De plus, à titre d'**autorisation supplémentaire** au sens de l'article 7 de la licence : les fichiers que l'assistant de nouveau projet génère à partir de ses modèles (par exemple `main.py`, `README.md`, les réglages `.vscode`) peuvent être utilisés, modifiés et distribués sous la licence de votre choix, ou sans licence, sans être soumis aux conditions de la GPL (voir [licenses/template-exception.txt](licenses/template-exception.txt)).
 
@@ -244,6 +252,8 @@ Tüm lisans metinleri kurulumdaki `THIRD_PARTY_NOTICES.txt` dosyasındadır (uyg
 
 **Sin garantía.** Pyvot se ofrece **"TAL CUAL" (AS IS)**. En la medida en que lo permita la ley aplicable, **no se otorga ninguna garantía**, expresa o implícita, incluida la idoneidad para un fin determinado, el funcionamiento sin errores o la fiabilidad. Usted asume todo el riesgo derivado del uso del programa y los autores **no serán responsables** de ningún daño, incluida la pérdida de datos (secciones 15 y 16 de la licencia). Haga copias de seguridad de sus proyectos importantes con regularidad y use control de versiones (Git).
 
+**Las normas imperativas no se ven afectadas.** Esta exclusión de garantía y de responsabilidad solo se aplica en la medida en que lo permita la ley aplicable. No limita los derechos que le otorgan normas imperativas que no pueden excluirse por contrato o licencia, como la legislación de protección del consumidor (en Turquía, la Ley n.º 6502 de Protección del Consumidor) o la responsabilidad por dolo o culpa grave.
+
 **Los proyectos que crea son suyos.** La licencia de Pyvot cubre a Pyvot en sí; no cubre el código que usted escribe ni los proyectos que crea con él. Además, como **permiso adicional** según la sección 7 de la licencia: los archivos que el asistente de nuevo proyecto genera a partir de sus plantillas (por ejemplo `main.py`, `README.md`, la configuración de `.vscode`) pueden usarse, modificarse y distribuirse bajo la licencia que usted elija, o sin licencia, sin las condiciones de la GPL (consulte [licenses/template-exception.txt](licenses/template-exception.txt)).
 
 **Componentes de terceros.** Pyvot incluye los componentes de código abierto enumerados en la tabla anterior; cada uno pertenece a sus autores y se distribuye bajo su propia licencia. Las bibliotecas de Qt están bajo la LGPL-3.0 y se instalan como archivos separados en `_internal\PySide6`: tiene derecho a sustituirlas por archivos de Qt compatibles que usted haya modificado o compilado. El código fuente de Qt está en https://download.qt.io/official_releases/qt/ y el de PySide6 en https://code.qt.io/cgit/pyside/pyside-setup.git/.
@@ -269,6 +279,8 @@ Tüm lisans metinleri kurulumdaki `THIRD_PARTY_NOTICES.txt` dosyasındadır (uyg
 - Essas condições só se aplicam à **distribuição**. Se você usar o Pyvot sozinho ou dentro da sua organização, mesmo modificado, não tem nenhuma obrigação enquanto não o entregar a outras pessoas.
 
 **Sem garantia.** O Pyvot é fornecido **"NO ESTADO EM QUE SE ENCONTRA" (AS IS)**. Na medida permitida pela lei aplicável, **não há nenhuma garantia**, expressa ou implícita, incluindo adequação a uma finalidade específica, funcionamento sem erros ou confiabilidade. Todo o risco do uso do programa é seu, e os autores **não serão responsáveis** por nenhum dano, incluindo perda de dados (seções 15 e 16 da licença). Faça backup dos seus projetos importantes regularmente e use controle de versão (Git).
+
+**As normas imperativas não são afetadas.** Esta exclusão de garantia e de responsabilidade só se aplica na medida permitida pela lei aplicável. Ela não limita os direitos que você tem por normas imperativas que não podem ser afastadas por contrato ou licença, como as leis de defesa do consumidor (na Turquia, a Lei n.º 6502 de Proteção do Consumidor) ou a responsabilidade por dolo ou culpa grave.
 
 **Os projetos que você cria são seus.** A licença do Pyvot cobre o próprio Pyvot; ela não cobre o código que você escreve nem os projetos que você cria com ele. Além disso, como **permissão adicional** nos termos da seção 7 da licença: os arquivos que o assistente de novo projeto gera a partir dos seus modelos (por exemplo `main.py`, `README.md`, as configurações de `.vscode`) podem ser usados, modificados e distribuídos sob a licença que você escolher, ou sem licença, sem as condições da GPL (veja [licenses/template-exception.txt](licenses/template-exception.txt)).
 

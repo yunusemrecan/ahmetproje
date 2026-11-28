@@ -23,6 +23,8 @@ ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir=Output
 OutputBaseFilename=Pyvot-Setup-{#AppVersion}
 SetupIconFile=pyvot.ico
+; Kurulumda Pyvot'un lisansı (GPL-3.0) gösterilir.
+LicenseFile=..\LICENSE
 UninstallDisplayIcon={app}\Pyvot.exe
 Compression=lzma2/max
 SolidCompression=yes

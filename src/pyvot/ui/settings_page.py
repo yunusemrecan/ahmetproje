@@ -23,6 +23,30 @@ from pyvot.ui.context import AppContext
 from pyvot.ui.widgets import muted, page_title
 
 
+def license_file(name: str):  # noqa: ANN201
+    """Paketlenmiş uygulamada exe'nin yanındaki, geliştirmede depodaki lisans dosyası."""
+    import sys
+    from pathlib import Path
+
+    if getattr(sys, "frozen", False):
+        path = Path(sys.executable).parent / name
+        return path if path.is_file() else None
+    root = Path(__file__).resolve().parents[3]
+    candidates = {"LICENSE.txt": root / "LICENSE", "THIRD_PARTY_NOTICES.txt": root / "dist" / "Pyvot" / name}
+    path = candidates.get(name)
+    return path if path is not None and path.is_file() else None
+
+
+def open_license_file(parent: QWidget, name: str) -> None:
+    from PySide6.QtWidgets import QMessageBox
+
+    path = license_file(name)
+    if path is None:
+        QMessageBox.information(parent, tr("about.show_notices"), tr("about.notices_missing"))
+        return
+    QDesktopServices.openUrl(QUrl.fromLocalFile(str(path)))
+
+
 class SettingsPage(QWidget):
     theme_changed = Signal(str)
     backend_changed = Signal()
@@ -90,8 +114,17 @@ class SettingsPage(QWidget):
         about = QGroupBox(tr("settings.about"))
         about_layout = QVBoxLayout(about)
         about_layout.addWidget(muted(tr("settings.version", version=__version__)))
+        about_layout.addWidget(muted(tr("about.license_line")))
         open_data = QPushButton(tr("settings.open_data"))
-        about_layout.addWidget(open_data)
+        license_btn = QPushButton(tr("about.show_license"))
+        notices_btn = QPushButton(tr("about.show_notices"))
+        license_btn.clicked.connect(lambda: open_license_file(self, "LICENSE.txt"))
+        notices_btn.clicked.connect(lambda: open_license_file(self, "THIRD_PARTY_NOTICES.txt"))
+        buttons_row = QHBoxLayout()
+        for button in (open_data, license_btn, notices_btn):
+            buttons_row.addWidget(button)
+        buttons_row.addStretch(1)
+        about_layout.addLayout(buttons_row)
 
         layout = QVBoxLayout(self)
         layout.addWidget(page_title(tr("nav.settings")))

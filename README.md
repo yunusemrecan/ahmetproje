@@ -129,4 +129,10 @@ Yeni bir arayüz metni eklerken onu `i18n.py` içindeki iki dile de ekleyin; tes
 
 ## Lisans
 
-Henüz bir lisans seçilmedi.
+Copyright (C) 2026 Pyvot katkıda bulunanları.
+
+Pyvot, **GNU General Public License sürüm 3 ya da (isteğinize göre) daha sonraki bir sürüm** (GPL-3.0-or-later) ile lisanslanmıştır; metni [LICENSE](LICENSE) dosyasındadır. Program hiçbir garanti olmadan dağıtılır.
+
+Uygulamanın içinde başka projelerin bileşenleri de dağıtılır: Python (PSF), Qt / PySide6 ve Qt WebEngine (LGPL-3.0), Chromium (BSD-3-Clause), Monaco Editor (MIT), uv (MIT/Apache-2.0), Ruff (MIT), packaging (Apache-2.0/BSD) ve PyInstaller başlatıcısı (GPL-2.0, istisnalı). Lisans metinleri her derlemede `scripts/third_party_notices.py` ile toplanır ve kurulumda `THIRD_PARTY_NOTICES.txt` olarak gelir; uygulamada **Ayarlar › Hakkında › Üçüncü taraf lisansları**'ndan açılabilir. Qt kütüphaneleri `_internal\PySide6` altında ayrı dosyalardır; LGPL gereği kendi sürümünüzle değiştirebilirsiniz.
+
+Not: Proje şablonlarının kurduğu paketler (pandas, Flask, PySide6, pygame-ce…) Pyvot'un içinde dağıtılmaz; projenizi oluştururken sizin bilgisayarınıza indirilir ve kendi lisanslarıyla gelir.

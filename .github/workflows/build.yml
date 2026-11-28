@@ -85,6 +85,7 @@ jobs:
           python scripts/write_version_info.py
           pyinstaller --noconfirm pyvot.spec
           python scripts/bundle_tools.py
+          python scripts/third_party_notices.py
 
       - name: Çalışma denemesi (paketlenmiş uygulama)
         shell: pwsh

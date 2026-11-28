@@ -1,0 +1,28 @@
+Qt for Python (PySide6, Shiboken6) ve Qt kütüphaneleri
+======================================================
+
+Pyvot, Qt for Python (PySide6) ve Qt 6 kütüphanelerini kullanır. Bu bileşenler
+The Qt Company Ltd. ve katkıda bulunanlarının telif hakkı altındadır ve
+GNU Lesser General Public License sürüm 3 (LGPL-3.0) ile lisanslanmıştır
+(alternatif olarak GPL-2.0 ya da GPL-3.0). LGPL-3.0 metni aşağıdadır; LGPL,
+GNU GPL sürüm 3'e ek izinler tanır, GPL-3.0 metni Pyvot ile birlikte gelen
+LICENSE.txt dosyasındadır.
+
+Kaynak kod
+  Qt:        https://download.qt.io/official_releases/qt/
+  Qt for Python (PySide6, Shiboken6): https://code.qt.io/cgit/pyside/pyside-setup.git/
+  Pyvot'ta kullanılan sürümler bu bölümün başlığında yazar.
+
+Qt kütüphanelerini değiştirme hakkı
+  Qt kütüphaneleri Pyvot'un kurulum klasöründe, _internal\PySide6 altında ayrı
+  dosyalar (DLL) olarak bulunur ve Pyvot'a dinamik olarak bağlanır. LGPL-3.0
+  gereği bu dosyaları, aynı sürümle ikili uyumlu, kendi değiştirdiğiniz ya da
+  derlediğiniz Qt / PySide6 dosyalarıyla değiştirebilirsiniz.
+
+Qt WebEngine ve Chromium
+  Pyvot'un kod editörü Qt WebEngine'i kullanır. Qt WebEngine, The Chromium
+  Authors'ın Chromium projesine dayanır (BSD-3-Clause, metni aşağıda) ve
+  Chromium çok sayıda başka açık kaynak bileşen içerir. Bu bileşenlerin tam
+  listesi ve lisansları:
+    https://doc.qt.io/qt-6/qtwebengine-licensing.html
+    https://source.chromium.org/chromium/chromium/src/+/main:tools/licenses/

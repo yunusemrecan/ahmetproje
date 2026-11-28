@@ -34,7 +34,11 @@ def _utf8_output() -> None:
 
 def main() -> int:
     _utf8_output()
-    if STAMP.exists() and STAMP.read_text(encoding="utf-8").strip() == VERSION:
+    if (
+        STAMP.exists()
+        and STAMP.read_text(encoding="utf-8").strip() == VERSION
+        and (TARGET / "ThirdPartyNotices.txt").exists()
+    ):
         print(f"Monaco {VERSION} zaten var: {TARGET}")
         return 0
     print(f"İndiriliyor: {URL}")
@@ -62,10 +66,10 @@ def main() -> int:
             extracted = archive.extractfile(member)
             assert extracted is not None
             dest.write_bytes(extracted.read())
-        license_member = archive.getmember("package/LICENSE")
-        license_file = archive.extractfile(license_member)
-        assert license_file is not None
-        (TARGET / "LICENSE").write_bytes(license_file.read())
+        for name in ("LICENSE", "ThirdPartyNotices.txt"):  # lisans bildirimleri pakete girer
+            member = archive.extractfile(archive.getmember(f"package/{name}"))
+            assert member is not None
+            (TARGET / name).write_bytes(member.read())
     STAMP.write_text(VERSION + "\n", encoding="utf-8")
     size = sum(f.stat().st_size for f in TARGET.rglob("*") if f.is_file())
     print(f"Monaco {VERSION} hazır: {TARGET} ({size / 1e6:.1f} MB)")

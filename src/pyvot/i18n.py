@@ -382,6 +382,12 @@ TR: dict[str, str] = {
     "preview.not_text_large": "\"{name}\" editörde açılamayacak kadar büyük (5 MB'tan büyük).",
     "preview.not_text_unreadable": "\"{name}\" okunamadı.",
     "app.unexpected_error": "Beklenmeyen bir hata oluştu:\n{error}\n\nAyrıntılar şu dosyaya yazıldı:\n{path}",
+    "about.license_line": "Copyright (C) 2026 Pyvot katkıda bulunanları. GNU GPL sürüm 3 ya da sonrası ile lisanslanmıştır; hiçbir garanti verilmez.",
+    "about.source": "Kaynak kod",
+    "about.see_settings": "Lisans ve üçüncü taraf lisansları: Ayarlar › Hakkında.",
+    "about.show_license": "Lisans (GPL-3.0)",
+    "about.show_notices": "Üçüncü taraf lisansları",
+    "about.notices_missing": "Bu dosya yalnızca paketlenmiş uygulamada bulunur (geliştirme ortamında scripts/third_party_notices.py ile üretilir).",
 }
 
 EN: dict[str, str] = {
@@ -748,6 +754,12 @@ EN: dict[str, str] = {
     "preview.not_text_large": "\"{name}\" is too large to open in the editor (over 5 MB).",
     "preview.not_text_unreadable": "\"{name}\" could not be read.",
     "app.unexpected_error": "An unexpected error occurred:\n{error}\n\nDetails were written to:\n{path}",
+    "about.license_line": "Copyright (C) 2026 Pyvot contributors. Licensed under the GNU GPL version 3 or later; comes with no warranty.",
+    "about.source": "Source code",
+    "about.see_settings": "License and third-party notices: Settings › About.",
+    "about.show_license": "License (GPL-3.0)",
+    "about.show_notices": "Third-party notices",
+    "about.notices_missing": "This file only exists in the packaged app (in a development setup, generate it with scripts/third_party_notices.py).",
 }
 
 LANGUAGES = {"tr": TR, "en": EN}
